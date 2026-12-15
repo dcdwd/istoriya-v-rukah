@@ -3,175 +3,246 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>История в руках — школьный проект: 3D-печать и NFC</title>
-<meta name="description" content="Пять исторических предметов IX–XIX веков, напечатанных на 3D-принтере. В каждом — NFC-метка со страницей-описанием.">
-<meta name="theme-color" content="#efe7d9">
+<title>История в руках — РТУ МИРЭА, КББО-12-26</title>
+<meta name="description" content="Три исторических предмета XII–XVI веков, напечатанные на 3D-принтере. Внутри каждого — NFC-метка: приложите телефон, и откроется страница с рассказом о предмете.">
+<meta name="theme-color" content="#0a0908">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0908'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23c99a4b' stroke-width='1.4'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%23c99a4b'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.className += ' js';</script>
 </head>
 <body>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html">История <span>в руках</span></a>
-    <nav class="site-nav">
-      <a href="index.html" aria-current="page">Проект</a>
-      <a href="helmet.html">Шлем</a>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="index.html">История <b>в руках</b></a>
+    <nav class="nav">
+      <a href="#exhibits">Экспонаты</a>
       <a href="rook.html">Ладья</a>
       <a href="bishop.html">Епископ</a>
       <a href="astrolabe.html">Астролябия</a>
     </nav>
   </div>
+  <div class="progress" id="bar"></div>
 </header>
 
 <main>
 
-  <section class="hero wrap">
-    <div class="hero-grid">
+  <section class="hero">
+    <div class="wrap hero-grid">
+
       <div>
-        <p class="eyebrow">Школьный проект · история · IX–XIX вв.</p>
-        <h1>История<br>в руках</h1>
-        <p class="lead">Пять предметов из разных эпох, напечатанных на 3D-принтере. Внутри каждого спрятана NFC-метка: приложите телефон — и откроется страница с рассказом об этом предмете.</p>
-        <div class="stat-row">
-          <div class="stat"><b>5</b><span>экспонатов</span></div>
-          <div class="stat"><b>X–XIX</b><span>века</span></div>
+        <p class="kicker">РТУ МИРЭА · КББО-12-26 · проект по истории</p>
+        <h1 class="display">История<br><em>в руках</em></h1>
+        <p class="lead">Три предмета из разных эпох, напечатанные на 3D-принтере. Внутри каждого спрятана NFC-метка: приложите телефон — и откроется страница с рассказом об этом предмете.</p>
+        <div class="stats">
+          <div class="stat"><b>3</b><span>экспоната</span></div>
+          <div class="stat"><b>XII–XVI</b><span>века</span></div>
           <div class="stat"><b>1</b><span>прикосновение</span></div>
         </div>
       </div>
-      <figure class="hero-figure">
-        <img src="set.jpg" alt="Льюисские шахматы, XII век" loading="lazy">
-        <figcaption>Льюисские шахматы, ок. 1150–1200 гг. Две фигуры из набора печатаются для проекта. Фото: Wikimedia Commons.</figcaption>
-      </figure>
-    </div>
-  </section>
 
-  <section class="wrap">
-    <div class="timeline">
-      <div class="timeline-track">
-        <a class="tl-item" href="helmet.html"><b>X век</b><span>Шлем</span></a>
-        <a class="tl-item" href="rook.html"><b>XII век</b><span>Ладья</span></a>
-        <a class="tl-item" href="bishop.html"><b>XII век</b><span>Епископ</span></a>
-        <a class="tl-item" href="astrolabe.html"><b>XIV–XVI</b><span>Астролябия</span></a>
-        <div class="tl-item is-soon"><b>XIX век</b><span>Лампа</span></div>
+      <div class="plates">
+        <figure class="plate tall">
+          <img src="rook.jpg" alt="Ладья из льюисского шахматного набора, рисунок 1845 года">
+          <figcaption>Льюисские шахматы · ладья</figcaption>
+        </figure>
+        <figure class="plate">
+          <img src="bishop.jpg" alt="Епископ из льюисского шахматного набора, рисунок 1845 года">
+          <figcaption>Епископ · ок. 1150–1200</figcaption>
+        </figure>
+        <figure class="plate dark">
+          <img src="astrolabe.jpg" alt="Напечатанная модель средневековой астролябии">
+          <figcaption>Астролябия · реконструкция</figcaption>
+        </figure>
       </div>
+
     </div>
   </section>
 
-  <section class="wrap">
-    <div class="section-head">
-      <h2>Экспонаты</h2>
-      <span>нажмите на карточку, чтобы открыть страницу</span>
-    </div>
+  <section class="section" id="exhibits">
+    <div class="wrap">
 
-    <ul class="cards">
-      <li>
-        <a class="card" href="helmet.html">
-          <div class="card-media"><img src="helmet.jpg" alt="Шлем Гьермундбу" loading="lazy"></div>
+      <div class="section-head reveal">
+        <h2 class="sec">Экспонаты</h2>
+        <p>Три предмета — три сюжета: культура и торговля, церковь и власть, навигация и освоение мира.</p>
+      </div>
+
+      <div class="grid3">
+
+        <a class="card reveal d1" href="rook.html">
+          <div class="card-media">
+            <span class="card-num">01</span>
+            <img src="rook.jpg" alt="Ладья-стражник из льюисского набора">
+          </div>
           <div class="card-body">
-            <p class="card-kicker">X век · Норвегия</p>
-            <p class="card-title">Шлем Гьермундбу</p>
-            <p class="card-text">Единственный целиком сохранившийся шлем эпохи викингов — и главный довод против рогатых шлемов из кино.</p>
+            <p class="card-era">XII век · Шотландия</p>
+            <h3>Ладья-стражник</h3>
+            <p>Воин с мечом и щитом. В Европе эта фигура стала башней, в России — ладьёй, а начиналась она как колесница в Индии.</p>
+            <span class="card-go"><i></i>Открыть</span>
           </div>
         </a>
-      </li>
-      <li>
-        <a class="card" href="rook.html">
-          <div class="card-media"><img src="rook.jpg" alt="Ладья из льюисских шахмат" class="contain" loading="lazy"></div>
+
+        <a class="card reveal d2" href="bishop.html">
+          <div class="card-media">
+            <span class="card-num">02</span>
+            <img src="bishop.jpg" alt="Епископ из льюисского набора">
+          </div>
           <div class="card-body">
-            <p class="card-kicker">XII век · Шотландия</p>
-            <p class="card-title">Ладья-стражник</p>
-            <p class="card-text">Воин со щитом и мечом. В Европе эта фигура стала башней, а в России — ладьёй.</p>
+            <p class="card-era">XII век · Шотландия</p>
+            <h3>Епископ</h3>
+            <p>Сидящая фигура в митре, с посохом-крюком и книгой. Так абстрактный восточный «слон» превратился в европейского священнослужителя.</p>
+            <span class="card-go"><i></i>Открыть</span>
           </div>
         </a>
-      </li>
-      <li>
-        <a class="card" href="bishop.html">
-          <div class="card-media"><img src="bishop.jpg" alt="Епископ из льюисских шахмат" class="contain" loading="lazy"></div>
+
+        <a class="card reveal d3" href="astrolabe.html">
+          <div class="card-media dark">
+            <span class="card-num">03</span>
+            <img src="astrolabe.jpg" alt="Модель средневековой астролябии">
+          </div>
           <div class="card-body">
-            <p class="card-kicker">XII век · Шотландия</p>
-            <p class="card-title">Епископ</p>
-            <p class="card-text">Фигура в митре с посохом. Так абстрактный «слон» с Востока превратился в европейского священнослужителя.</p>
+            <p class="card-era">XIV–XVI века · Европа</p>
+            <h3>Астролябия</h3>
+            <p>Карманный компьютер Средневековья: плоская латунная пластина, которая заменяла небесный глобус.</p>
+            <span class="card-go"><i></i>Открыть</span>
           </div>
         </a>
-      </li>
-      <li>
-        <a class="card" href="astrolabe.html">
-          <div class="card-media"><img src="astrolabe.jpg" alt="Астролябия" loading="lazy"></div>
-          <div class="card-body">
-            <p class="card-kicker">XIV–XVI века · Европа</p>
-            <p class="card-title">Астролябия</p>
-            <p class="card-text">Карманный компьютер Средневековья: плоская модель неба, которая показывала время и широту.</p>
-          </div>
-        </a>
-      </li>
-      <li>
-        <div class="card is-soon">
-          <div class="card-media"></div>
-          <div class="card-body">
-            <p class="card-kicker">XIX век · в работе</p>
-            <p class="card-title">Керосиновая лампа</p>
-            <p class="card-text">Пятый экспонат. Модель уже подобрана, печать — на следующем этапе.</p>
-          </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+
+      <div class="section-head reveal">
+        <h2 class="sec">Логика набора</h2>
+        <p>Это не три случайные древности, а три сдвига, которые вместе показывают, как менялся мир между XII и XVI веками.</p>
+      </div>
+
+      <div class="logic reveal">
+        <div class="logic-row">
+          <b>01</b>
+          <h4>Культура и торговля</h4>
+          <p>Моржовый клык, норвежская резьба, шотландский берег, индийские правила игры. В одной фигурке виден весь северный торговый маршрут.</p>
         </div>
-      </li>
-    </ul>
-  </section>
-
-  <section class="wrap">
-    <div class="section-head">
-      <h2>Как это работает</h2>
-    </div>
-    <ol class="steps">
-      <li><b>Приложите телефон</b>Корпус телефона подносится к фигурке — метка спрятана внутри, под слоем пластика.</li>
-      <li><b>Открывается страница</b>Телефон сам переходит по адресу, записанному в метке. Приложение не нужно.</li>
-      <li><b>Читайте и смотрите</b>На странице — датировка, история предмета, оригинал в музее и то, как сделана модель.</li>
-    </ol>
-  </section>
-
-  <hr class="rule wrap" style="max-width:1040px">
-
-  <section class="wrap">
-    <div class="section-head">
-      <h2>О проекте</h2>
-    </div>
-    <div class="hero-grid" style="align-items:start; gap:38px">
-      <div>
-        <p>Проект соединяет две вещи, которые обычно существуют отдельно: исторический предмет и цифровую технологию. Напечатанная фигурка — это не сувенир, а «объект-ключ»: она сама открывает свой рассказ.</p>
-        <p>Логика набора — не «пять древностей», а пять сдвигов: военное дело, культура и торговля, навигация, освоение мира, электрический свет. Каждый предмет показывает, как менялся мир между IX и XIX веками.</p>
-        <p>Модели взяты из открытых музейных архивов и сообществ 3D-печати — с указанием авторов и лицензий. Оригиналы хранятся в Музее культурной истории в Осло, Британском музее и Национальном музее Шотландии.</p>
+        <div class="logic-row">
+          <b>02</b>
+          <h4>Церковь и власть</h4>
+          <p>На доске рядом с королём сидит епископ. Игра зафиксировала расстановку сил в средневековом обществе точнее многих хроник.</p>
+        </div>
+        <div class="logic-row">
+          <b>03</b>
+          <h4>Навигация и мир</h4>
+          <p>Прибор, которым определяли широту в открытом море. Без него не было бы ни карт Нового времени, ни самого понятия «дальнее плавание».</p>
+        </div>
       </div>
-      <div>
-        <dl class="facts">
-          <div><dt>Печать</dt><dd>FDM, PLA, слой 0,12–0,16 мм</dd></div>
-          <div><dt>Метка</dt><dd>NFC NTAG213/215, 13,56 МГц</dd></div>
-          <div><dt>Крепление</dt><dd>полость в модели, пауза печати</dd></div>
-          <div><dt>Сайт</dt><dd>статический HTML, работает без интернета после загрузки</dd></div>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+
+      <div class="section-head reveal">
+        <h2 class="sec">Как это работает</h2>
+        <p>Физический предмет сам открывает свой рассказ. Ни приложения, ни QR-кода, ни поиска в интернете.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal d1">
+          <h4>Приложите телефон</h4>
+          <p>Метка спрятана внутри фигуры, под слоем пластика. Достаточно поднести корпус телефона к экспонату.</p>
+        </div>
+        <div class="step reveal d2">
+          <h4>Открывается страница</h4>
+          <p>Телефон сам переходит по адресу, записанному в метке. Приложение не нужно — работает браузер.</p>
+        </div>
+        <div class="step reveal d3">
+          <h4>Читайте и смотрите</h4>
+          <p>На странице — датировка, история предмета, оригинал в музее и происхождение модели.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+
+      <div class="section-head reveal">
+        <h2 class="sec">О проекте</h2>
+      </div>
+
+      <div class="about">
+
+        <div class="reveal">
+          <p>Проект соединяет две вещи, которые обычно существуют отдельно: исторический предмет и цифровое описание. Напечатанная фигурка здесь не сувенир, а «объект-ключ»: она сама открывает свой рассказ.</p>
+          <p>Идея в том, что вещь и текст должны быть неразделимы. Пока описание живёт в презентации, предмет остаётся молчаливым экспонатом. Как только метка связала их, любое прикосновение к фигурке превращается в вопрос «а что это такое» — и сразу получает ответ.</p>
+          <p>Технически всё максимально просто: статический сайт, который открывается на любом телефоне, и одна NFC-метка в каждой фигуре. Ни сервера, ни базы данных, ни регистрации.</p>
+
+          <ul class="tasks">
+            <li>выбрать три предмета, показывающих разные сдвиги XII–XVI веков;</li>
+            <li>найти открытые 3D-модели музейного качества и проверить лицензии;</li>
+            <li>собрать сайт без сервера и внешних библиотек — работает с любого телефона;</li>
+            <li>связать физический предмет и страницу NFC-меткой;</li>
+            <li>предусмотреть резервный доступ по QR-коду на табличке.</li>
+          </ul>
+        </div>
+
+        <dl class="facts reveal d2">
+          <div><dt>Предметы</dt><dd>3 модели из открытых музейных архивов</dd></div>
+          <div><dt>Метка</dt><dd>NFC NTAG213, 13,56 МГц, запись NDEF&nbsp;→&nbsp;URL</dd></div>
+          <div><dt>Сайт</dt><dd>статический HTML, без сервера и базы данных</dd></div>
           <div><dt>Резерв</dt><dd>QR-код на табличке рядом с экспонатом</dd></div>
+          <div><dt>Учреждение</dt><dd>РТУ МИРЭА, КББО-12-26</dd></div>
         </dl>
+
       </div>
+
+      <figure class="reveal" style="margin:64px 0 0">
+        <div class="media-frame dark" style="padding:10px">
+          <img src="set.jpg" alt="Льюисские шахматы в витрине музея">
+        </div>
+        <figcaption class="muted small" style="margin-top:14px">Льюисские шахматы, ок. 1150–1200 гг. Две фигуры из набора напечатаны для проекта. Фото: Wikimedia Commons.</figcaption>
+      </figure>
+
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer">
-  <div class="wrap foot-grid">
-    <div>
-      <b>Источники моделей</b>
-      <ul>
-        <li><a href="https://www.printables.com/model/260397-gjermundbu-viking-helmet">Gjermundbu Viking Helmet</a> — Loafers Lodge, Printables (CC BY-NC)</li>
-        <li><a href="https://scanthe.world/artefact/20752">The Lewis Chessmen</a> — Scan the World / MyMiniFactory (CC BY-NC-SA)</li>
-        <li><a href="https://www.printables.com/model/200593-astrolabe-based-on-medieval-designs-wip">Astrolabe based on Medieval Designs</a> — antagonizerr, Printables (CC BY-SA)</li>
-      </ul>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h5>Проект</h5>
+        <p>«История в руках» — учебный проект кафедры КББО, РТУ МИРЭА. Три исторических предмета, три NFC-метки, один статический сайт.</p>
+      </div>
+      <div>
+        <h5>Модели и лицензии</h5>
+        <ul>
+          <li>Льюисские шахматы — Scan the World, <a href="https://scanthe.world/artefact/20752">scanthe.world/artefact/20752</a>, CC BY-NC-SA</li>
+          <li>Астролябия — antagonizerr, <a href="https://www.printables.com/model/200593-astrolabe-based-on-medieval-designs-wip">Printables 200593</a>, CC BY-SA 4.0</li>
+        </ul>
+      </div>
+      <div>
+        <h5>Изображения</h5>
+        <ul>
+          <li>Рисунки шахматных фигур, 1845 — Wikimedia Commons, общественное достояние</li>
+          <li>Фотография витрины — Wikimedia Commons</li>
+          <li>Рендер астролябии — автор модели</li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <b>Иллюстрации</b>
-      <ul>
-        <li>Гравюры ладьи и епископа — из книги Ч. Томлинсона «Amusements in Chess», 1845 (общественное достояние), через Wikimedia Commons.</li>
-        <li>Фото набора — Wikimedia Commons.</li>
-      </ul>
+    <div class="foot-sign">
+      <span>РТУ МИРЭА · КББО-12-26</span>
+      <span>История в руках · XII–XVI века</span>
     </div>
   </div>
 </footer>
 
+<script src="app.js"></script>
 </body>
 </html>
